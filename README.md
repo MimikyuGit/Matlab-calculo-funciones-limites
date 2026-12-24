@@ -1,5 +1,6 @@
 # Análisis Computacional de Funciones, Límites, Sucesiones y Series en MATLAB
 
+(PROYECTO APOYADO CON IA)
 Repositorio modular de scripts en MATLAB para la visualización vectorizada de funciones algebraicas, límites, funciones trigonométricas, sucesiones numéricas, sumatorias finitas y series infinitas, respaldado por sus exportaciones en PDF vectorial para el informe en LaTeX/Overleaf.
 
 ## Estructura del repositorio
